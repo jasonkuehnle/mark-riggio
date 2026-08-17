@@ -42,7 +42,7 @@ export default function About() {
             former church into Haven, South Oakland’s first independent
             performance space in decades, designing and building its technical
             infrastructure. He leads production for major events like the
-            Oakland Block Party, and works in Pittsburgh as a freelance audio
+            Oakland Block Party, and works in Philadelphia as a freelance audio
             engineer. He also runs 8 Trak Entertainment, a live production
             company focused on lighting and audio reinforcement.
           </h4>
@@ -73,7 +73,7 @@ export default function About() {
 
           <h4 className={styles.bottomText}>
             Whether he is touring as a drummer, designing AV systems for
-            national conferences, or hosting events in Pittsburgh, Mark is
+            national conferences, or hosting events in Philadelphia, Mark is
             dedicated to transforming creative concepts into unforgettable live
             experiences.
           </h4>
